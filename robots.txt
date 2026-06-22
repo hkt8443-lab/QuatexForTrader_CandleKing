@@ -1,0 +1,39 @@
+# robots.txt for Quotex Trading Platform
+# https://quotaxstreder.netlify.app/
+
+# Allow all legitimate search engines
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /private/
+Disallow: /user/
+Disallow: /*.json$
+Disallow: /*.xml$
+Disallow: /api/
+Disallow: /cgi-bin/
+Disallow: /temp/
+Disallow: /cache/
+
+# Specific rules for Google
+User-agent: Googlebot
+Allow: /
+Crawl-delay: 1
+
+# Specific rules for Bing
+User-agent: Bingbot
+Allow: /
+Crawl-delay: 1
+
+# Block bad bots
+User-agent: AhrefsBot
+User-agent: SemrushBot
+User-agent: DotBot
+User-agent: MJ12bot
+Disallow: /
+
+# Sitemap location
+Sitemap: https://quotaxstreder.netlify.app/sitemap.xml
+Sitemap: https://quotaxstreder.netlify.app/sitemap-index.xml
+
+# Request rate
+Request-rate: 30/60
